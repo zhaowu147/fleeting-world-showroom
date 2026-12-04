@@ -1,0 +1,445 @@
+{
+  "version": 2,
+  "collections": [
+    {
+      "id": "hua-xi",
+      "series": "breath-of-nature",
+      "zh": "花息",
+      "en": "Petal Breath",
+      "accent": "#937580",
+      "swatches": [
+        "#FAEFEC",
+        "#E6D2D5",
+        "#D5BAC3",
+        "#BB9AA6",
+        "#937580"
+      ],
+      "tints": [
+        "#937580",
+        "#D5BAC3",
+        "#FAEFEC"
+      ],
+      "steps": [
+        {
+          "id": "front",
+          "url": "./assets/showroom/hua-xi-front-native-alpha.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "back",
+          "url": "./assets/showroom/hua-xi-back-native-alpha.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "board",
+          "url": "./assets/showroom/hua-xi-board.webp",
+          "worldH": 1.16,
+          "offsetY": -0.02
+        }
+      ],
+      "subtitle": "Dusty Pink"
+    },
+    {
+      "id": "zi-ai",
+      "series": "breath-of-nature",
+      "zh": "紫霭",
+      "en": "Violet Haze",
+      "accent": "#8E79A2",
+      "swatches": [
+        "#F4EEF7",
+        "#E4D9EF",
+        "#CDBBDD",
+        "#B39EC9",
+        "#8E79A2"
+      ],
+      "tints": [
+        "#8E79A2",
+        "#CDBBDD",
+        "#F4EEF7"
+      ],
+      "steps": [
+        {
+          "id": "front",
+          "url": "./assets/showroom/zi-ai-front-native-alpha.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "back",
+          "url": "./assets/showroom/zi-ai-back-native-alpha.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "board",
+          "url": "./assets/showroom/zi-ai-board.webp",
+          "worldH": 1.16,
+          "offsetY": -0.02
+        }
+      ],
+      "subtitle": "Pale Lavender"
+    },
+    {
+      "id": "qing-qi",
+      "series": "breath-of-nature",
+      "zh": "青栖",
+      "en": "Sage Haven",
+      "accent": "#7E8C75",
+      "swatches": [
+        "#F1F1E8",
+        "#DFE3D4",
+        "#C9D0BD",
+        "#AEB89F",
+        "#7E8C75"
+      ],
+      "tints": [
+        "#566B52",
+        "#8FA188",
+        "#DCE3D3"
+      ],
+      "steps": [
+        {
+          "id": "front",
+          "url": "./assets/showroom/qing-qi-front-native-alpha.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "back",
+          "url": "./assets/showroom/qing-qi-back-native-alpha.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "board",
+          "url": "./assets/showroom/qing-qi-board.webp",
+          "worldH": 1.16,
+          "offsetY": -0.02
+        }
+      ],
+      "subtitle": "Soft Sage"
+    },
+    {
+      "id": "fu-guang",
+      "series": "breath-of-nature",
+      "zh": "浮光",
+      "en": "Floating Light",
+      "accent": "#7A96A6",
+      "swatches": [
+        "#EEF2F2",
+        "#DCE7E9",
+        "#C4D6DE",
+        "#A8BFCB",
+        "#7A96A6"
+      ],
+      "tints": [
+        "#4F7286",
+        "#86A6B8",
+        "#D7E6EC"
+      ],
+      "steps": [
+        {
+          "id": "front",
+          "url": "./assets/showroom/fu-guang-front-native-alpha.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "back",
+          "url": "./assets/showroom/fu-guang-back-native-alpha.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "board",
+          "url": "./assets/showroom/fu-guang-board.webp",
+          "worldH": 1.16,
+          "offsetY": -0.02
+        }
+      ],
+      "subtitle": "Mist Blue"
+    },
+    {
+      "id": "spring-wind",
+      "en": "Spring Wind",
+      "zh": "春 · 春风拂芦水彩长裙",
+      "accent": "#8F9A84",
+      "swatches": [
+        "#E8E0D5",
+        "#AFB39C",
+        "#B6BDC3",
+        "#E0CDA3"
+      ],
+      "tints": [
+        "#7E8D74",
+        "#A9B5B8",
+        "#E8E0D5"
+      ],
+      "steps": [
+        {
+          "id": "front",
+          "url": "./assets/showroom/spring-wind-front-draped.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "back",
+          "url": "./assets/showroom/spring-wind-back-draped.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "board",
+          "url": "./assets/showroom/spring-wind-board-v2.webp",
+          "clearRects": [
+            [
+              693,
+              0,
+              843,
+              11
+            ],
+            [
+              693,
+              515,
+              843,
+              23
+            ],
+            [
+              693,
+              11,
+              9,
+              1001
+            ],
+            [
+              1524,
+              11,
+              12,
+              1001
+            ],
+            [
+              693,
+              1012,
+              843,
+              12
+            ]
+          ],
+          "worldH": 1.1,
+          "offsetY": -0.02
+        }
+      ],
+      "series": "four-seasons",
+      "subtitle": "Spring · Watercolor Reed Skirt"
+    },
+    {
+      "id": "mist-after-rain",
+      "en": "Mist After Rain",
+      "zh": "夏 · 雨后薄雾水彩长裙",
+      "accent": "#768B6B",
+      "swatches": [
+        "#E3DCC9",
+        "#9DAA8C",
+        "#A8B2B1",
+        "#CEBE8A"
+      ],
+      "tints": [
+        "#6B8260",
+        "#9DAA8C",
+        "#E3DCC9"
+      ],
+      "steps": [
+        {
+          "id": "front",
+          "url": "./assets/showroom/mist-after-rain-front-draped.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "back",
+          "url": "./assets/showroom/mist-after-rain-back-draped.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "board",
+          "url": "./assets/showroom/mist-after-rain-board-v2.webp",
+          "clearRects": [
+            [
+              735,
+              0,
+              801,
+              32
+            ],
+            [
+              735,
+              578,
+              801,
+              10
+            ],
+            [
+              735,
+              32,
+              17,
+              546
+            ],
+            [
+              1499,
+              32,
+              37,
+              546
+            ],
+            [
+              765,
+              988,
+              771,
+              36
+            ]
+          ],
+          "worldH": 1.1,
+          "offsetY": -0.02
+        }
+      ],
+      "series": "four-seasons",
+      "subtitle": "Summer · Botanical Watercolor Skirt"
+    },
+    {
+      "id": "fading-meadow",
+      "en": "Fading Meadow",
+      "zh": "秋 · 暮草微黄水彩长裙",
+      "accent": "#8C7758",
+      "swatches": [
+        "#E2D8CF",
+        "#C7BEAD",
+        "#A4A391",
+        "#B0B3B2",
+        "#8C7758"
+      ],
+      "tints": [
+        "#8C7758",
+        "#B4A894",
+        "#E2D8CF"
+      ],
+      "steps": [
+        {
+          "id": "front",
+          "url": "./assets/showroom/fading-meadow-front-draped.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "back",
+          "url": "./assets/showroom/fading-meadow-back-draped.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "board",
+          "url": "./assets/showroom/fading-meadow-board-v2.webp",
+          "clearRects": [
+            [
+              765,
+              0,
+              771,
+              7
+            ],
+            [
+              765,
+              508,
+              771,
+              12
+            ],
+            [
+              765,
+              7,
+              10,
+              1009
+            ],
+            [
+              1527,
+              7,
+              9,
+              1009
+            ],
+            [
+              765,
+              1016,
+              771,
+              8
+            ]
+          ],
+          "fringeRect": [
+            775,
+            520,
+            752,
+            237
+          ],
+          "worldH": 1.1,
+          "offsetY": -0.02
+        }
+      ],
+      "series": "four-seasons",
+      "subtitle": "Autumn · Watercolor Meadow Skirt"
+    },
+    {
+      "id": "silent-pines",
+      "en": "Silent Pines",
+      "zh": "冬 · 静松三层水彩长裙",
+      "accent": "#4B5652",
+      "swatches": [
+        "#DDD8D4",
+        "#BAB9BE",
+        "#8F9A9C",
+        "#757A76",
+        "#4B5652"
+      ],
+      "tints": [
+        "#2F4A40",
+        "#587568",
+        "#C8D4CE"
+      ],
+      "steps": [
+        {
+          "id": "front",
+          "url": "./assets/showroom/silent-pines-front-draped.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "back",
+          "url": "./assets/showroom/silent-pines-back-draped.webp",
+          "worldH": 1.34,
+          "offsetY": -0.045
+        },
+        {
+          "id": "board",
+          "url": "./assets/showroom/sp-board.webp",
+          "clearRects": [
+            [
+              710,
+              442,
+              520,
+              18
+            ]
+          ],
+          "worldH": 1.24,
+          "offsetY": -0.02
+        }
+      ],
+      "series": "four-seasons",
+      "subtitle": "Winter · Three-Tier Watercolor Skirt"
+    }
+  ],
+  "series": [
+    {
+      "id": "breath-of-nature",
+      "zh": "自然之息",
+      "en": "Breath of Nature"
+    },
+    {
+      "id": "four-seasons",
+      "zh": "四季",
+      "en": "Four Seasons"
+    }
+  ]
+}

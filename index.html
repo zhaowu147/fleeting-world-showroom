@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>FLEETING WORLD</title>
+  <meta
+    name="description"
+    content="FLEETING WORLD — Interactive WebGPU haute couture digital archive showcasing Breath of Nature and Four Seasons."
+  />
+  <meta name="theme-color" content="#ece1e4" />
+  <link rel="canonical" href="https://rwayana.shop/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preload" as="fetch" href="./showroom-catalog.json?v=draped-1" crossorigin="anonymous" />
+  <link rel="preload" as="image" href="./assets/showroom/hua-xi-front-native-alpha.webp" fetchpriority="high" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rwayana.shop/" />
+  <meta property="og:site_name" content="FLEETING WORLD" />
+  <meta property="og:title" content="FLEETING WORLD — Digital Couture Archive" />
+  <meta
+    property="og:description"
+    content="Interactive WebGPU particle couture showroom featuring Breath of Nature and Four Seasons."
+  />
+  <meta property="og:image" content="https://rwayana.shop/assets/showroom/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FLEETING WORLD — Digital Couture Archive" />
+  <meta
+    name="twitter:description"
+    content="Interactive WebGPU particle couture showroom featuring Breath of Nature and Four Seasons."
+  />
+  <meta name="twitter:image" content="https://rwayana.shop/assets/showroom/og-cover.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css?v=voxel-38" />
+</head>
+<body class="backdrop-preview is-ready" data-series="breath-of-nature" data-look="0">
+  <div class="gallery-bg" aria-hidden="true">
+    <canvas id="voxelBackdrop"></canvas>
+  </div>
+
+  <header class="masthead" id="masthead" aria-label="FLEETING WORLD">
+    <h1 class="masthead-title" id="mastheadTitle">
+      <span class="word-mask"><span class="word" style="--i:0">FLEETING</span></span>
+      <span class="word-space" aria-hidden="true"></span>
+      <span class="word-mask"><span class="word word--italic" style="--i:1">WORLD</span></span>
+    </h1>
+  </header>
+
+  <div class="stage-tools" id="stageTools" aria-label="Showroom tools">
+    <button type="button" class="stage-tool-btn" id="snapshotBtn" aria-label="Save postcard (S)" title="Save postcard (S)">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <rect x="2" y="3.5" width="12" height="9" rx="1" stroke="currentColor" stroke-width="1" />
+        <circle cx="8" cy="8" r="2.2" stroke="currentColor" stroke-width="1" />
+      </svg>
+    </button>
+  </div>
+
+  <nav class="look-rail" id="lookRail" aria-label="Browse the collections"></nav>
+  <aside class="look-caption" id="lookCaption" aria-live="polite"></aside>
+  <nav class="stage-arrows" id="stageArrows" aria-label="View navigation">
+    <button type="button" class="stage-arrow" id="prevStepBtn" aria-label="Previous view">
+      <svg width="24" height="10" viewBox="0 0 24 10" fill="none">
+        <line x1="24" y1="5" x2="2" y2="5" stroke="currentColor" stroke-width="0.9" />
+        <path d="M5.8 1.3L1.5 5L5.8 8.7" stroke="currentColor" stroke-width="0.9" />
+      </svg>
+    </button>
+    <span class="stage-step-dots" id="stageStepDots" aria-hidden="true"></span>
+    <button type="button" class="stage-arrow" id="nextStepBtn" aria-label="Next view">
+      <svg width="24" height="10" viewBox="0 0 24 10" fill="none">
+        <line x1="0" y1="5" x2="22" y2="5" stroke="currentColor" stroke-width="0.9" />
+        <path d="M18.2 1.3L22.5 5L18.2 8.7" stroke="currentColor" stroke-width="0.9" />
+      </svg>
+    </button>
+  </nav>
+
+  <div class="gallery-status" id="galleryStatus" hidden>
+    <span id="galleryStatusText" role="status" aria-live="polite"></span>
+    <button type="button" id="retryStepBtn" hidden>Retry</button>
+  </div>
+  <noscript><p class="gallery-status">Enable JavaScript to browse the showroom.</p></noscript>
+
+  <div class="opening-wash" aria-hidden="true"></div>
+  <script type="module" src="./voxel-backdrop.js?v=111"></script>
+  <script type="module" src="./masthead-voxels.js?v=2"></script>
+
+</body>
+</html>

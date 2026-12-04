@@ -1,0 +1,12 @@
+[project]
+name = "fleeting-world"
+version = "1.0.0"
+description = "Static runway showroom and media build tools"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=1.26,<3",
+    "Pillow>=10,<14",
+]
+
+[tool.uv]
+package = false
